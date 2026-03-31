@@ -1,16 +1,48 @@
-## Hi there 👋
+👋 Hi, I'm Dharsini Jayaprakash
 
-<!--
-**Dharsinijayaprakash/Dharsinijayaprakash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AIML Student | 🤖 AI Enthusiast | 💡 Problem Solver
+🌐 Portfolio: https://dharsinijayaprakash.vercel.app
 
-Here are some ideas to get you started:
+🚀 Passionate about building real-world AI solutions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+🎓 Pursuing Artificial Intelligence & Machine Learning
+🔭 Working on AI + Full Stack Projects
+🌱 Currently learning Deep Learning & Advanced AI Systems
+💡 Interested in:
+Medical Robotics 🏥
+Smart Agriculture 🌱
+AI-powered Applications 🤖
+🎯 Goal: To build impactful and scalable AI solutions
+🛠️ Tech Stack
+💻 Programming
+Python 🐍
+Java ☕
+JavaScript ⚡
+🌐 Web Development
+Next.js
+React.js
+Tailwind CSS
+🤖 AI/ML
+TensorFlow
+OpenCV
+Machine Learning Algorithms
+🛢️ Database
+MySQL
+⚙️ Tools
+Git & GitHub
+VS Code
+Postman
+📂 Featured Projects
+🐾 Wildlife Tracker Dashboard
+YOLO-based animal detection system
+Real-time monitoring using images/videos
+Analytics for conservation insights
+🌐 Portfolio
+👉 https://dharsinijayaprakash.vercel.app
+📫 Connect with Me
+💼 LinkedIn: www.linkedin.com/in/dharsini-jayaprakash-a23b7a2a2
+🐙 GitHub: https://github.com/Dharsinijayaprakash
+⚡ Fun Fact
+I love combining AI + Real-world problems to create meaningful solutions 🚀
+
